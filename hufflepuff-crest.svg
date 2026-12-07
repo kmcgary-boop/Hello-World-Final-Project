@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400">
+  <title>Hufflepuff-inspired badger crest</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fbe7a1"/><stop offset="1" stop-color="#c28c22"/></linearGradient>
+    <pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 12 0" stroke="#8d651a" stroke-opacity=".13"/></pattern>
+  </defs>
+  <path d="M180 12 330 56 319 205Q302 305 180 372 58 305 41 205L30 56Z" fill="#241e18" stroke="#8d651a" stroke-width="4"/>
+  <path d="M180 29 313 68 303 202Q287 294 180 353 73 294 57 202L47 68Z" fill="url(#gold)" stroke="#f8df8f" stroke-width="3"/>
+  <path d="M180 29 313 68 303 202Q287 294 180 353 73 294 57 202L47 68Z" fill="url(#lines)"/>
+  <g fill="#30271b"><path d="m180 48 4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/><path d="m88 87 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/><path d="m272 87 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
+  <text x="180" y="106" fill="#2a2119" font-family="Georgia,serif" font-size="23" text-anchor="middle" font-weight="bold" letter-spacing="2">HUFFLEPUFF</text>
+  <ellipse cx="180" cy="202" rx="107" ry="86" fill="#28231e" stroke="#f8e3a2" stroke-width="3"/>
+  <!-- Original stylized badger head -->
+  <path d="M120 160Q96 143 101 169L112 195Q111 237 151 259L180 278 209 259Q249 237 248 195L259 169Q264 143 240 160Q218 140 180 144 142 140 120 160Z" fill="#f5f0db" stroke="#171513" stroke-width="4"/>
+  <path d="M117 163Q137 161 151 183L173 253 160 263Q120 243 112 212Z" fill="#272421"/>
+  <path d="M243 163Q223 161 209 183L187 253 200 263Q240 243 248 212Z" fill="#272421"/>
+  <path d="M111 170Q105 154 118 166L128 181 116 185Z M249 170Q255 154 242 166L232 181 244 185Z" fill="#aaa398"/>
+  <ellipse cx="149" cy="199" rx="6" ry="4" fill="#f8d46e"/><ellipse cx="211" cy="199" rx="6" ry="4" fill="#f8d46e"/>
+  <path d="M164 246Q180 237 196 246 195 258 180 262 165 258 164 246Z" fill="#211e1a"/>
+  <path d="M180 261V267" stroke="#211e1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M58 291H302L288 315 302 339H58L72 315Z" fill="#29221a" stroke="#eac568" stroke-width="2"/>
+  <text x="180" y="321" fill="#f5d77a" font-family="Georgia,serif" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1">LOYALTY • KINDNESS</text>
+</svg>

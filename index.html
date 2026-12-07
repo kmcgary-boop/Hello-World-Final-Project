@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaitlyn McGary | A Hufflepuff's Story</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <p class="eyebrow">Hogwarts School of Witchcraft and Wizardry</p>
+        <h1>Meet Kaitlyn McGary</h1>
+        <p>A Hufflepuff with a rather unexpected family tree.</p>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#hogwarts">My Hogwarts Story</a></li>
+                <li><a href="#magic">Magic Corner</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="about" class="panel">
+            <h2>About Me</h2>
+            <div class="profile-grid">
+                <figure class="crest">
+                    <img src="hufflepuff-crest.svg" width="360" height="400"
+                         alt="Gold and black Hufflepuff-inspired shield with a badger, stars and a loyalty banner">
+                    <figcaption>My house: Hufflepuff</figcaption>
+                </figure>
+                <div>
+                    <h3>Beyond the castle walls</h3>
+                    <p>Hello! My name is Kaitlyn McGary. I am a college student learning web development, and I work in behavioral therapy. I enjoy helping others, being creative and learning new things.</p>
+                    <p>In my free time, I love writing fanfiction, playing video games and exploring fictional worlds, especially the wizarding world of Harry Potter.</p>
+                    <h3>A few of my favorite things</h3>
+                    <ul>
+                        <li>Writing fanfiction and creating original characters</li>
+                        <li>Playing Five Nights at Freddy's, Undertale and Call of Duty</li>
+                        <li>Harry Potter and magical adventures</li>
+                        <li>Learning how to build websites</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="hogwarts" class="panel">
+            <h2>My Hogwarts Story</h2>
+            <p>If I lived in the Harry Potter universe, my story would be a little different from the books.</p>
+            <div class="story-grid">
+                <article class="story-card">
+                    <h3>The Sorting Hat's Choice</h3>
+                    <p>I would be sorted into Hufflepuff because I value loyalty, kindness, patience and hard work. I believe the way we treat others is more important than how powerful we are.</p>
+                </article>
+                <article class="story-card">
+                    <h3>The Secret Riddle Connection</h3>
+                    <p>In my alternate-universe story, I would be Tom Riddle's half-sister. While my brother pursued power and immortality, I would choose friendship, compassion and my own path. Being related to the future Lord Voldemort would not decide who I became.</p>
+                </article>
+            </div>
+            <button id="reveal-button" type="button" aria-expanded="false" aria-controls="secret-message">Reveal my secret</button>
+            <p id="secret-message" role="status">A sealed letter from Hogwarts awaits...</p>
+        </section>
+
+        <section id="magic" class="panel">
+            <h2>My Interactive Magic Corner</h2>
+            <div class="story-grid">
+                <article class="story-card">
+                    <h3>Customize your magic</h3>
+                    <p>Choose a color to change the border of your magical aura in real time.</p>
+                    <label for="aura-color">Magical aura color</label>
+                    <input type="color" id="aura-color" value="#d7a82e">
+                    <p id="aura-preview">Your magical aura is glowing!</p>
+                </article>
+                <article class="story-card">
+                    <h3>Build a spellbook</h3>
+                    <p>Add your favorite spells to the list. You can remove them, too.</p>
+                    <form id="spell-form">
+                        <label for="spell-input">Spell name</label>
+                        <input type="text" id="spell-input" maxlength="60" placeholder="e.g., Lumos" required>
+                        <button type="submit">Add spell</button>
+                    </form>
+                    <ul id="spell-list" class="spell-list"></ul>
+                    <p id="spell-status" class="status" role="status"></p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made by Kaitlyn McGary | Proud Hufflepuff | 2026</p>
+        <p>Unofficial, fan-created student project.</p>
+        <a href="#main-content">Back to main content</a>
+    </footer>
+</body>
+</html>
